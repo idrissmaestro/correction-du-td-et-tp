@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TD</title>
+</head>
+
+<style>
+
+    header{
+        margin: 0px;
+        background-color: rgb(92, 97, 97);
+
+    }
+
+    header p{
+        padding: 10px;
+        text-align: center;
+        font-size: 40px;
+        font-family: Arial, Helvetica, sans-serif;
+
+    }
+
+    nav{
+        background-color: rgba(109, 124, 105, 0.89);
+
+    }
+   nav  ul{
+    
+        display: flex;
+        flex: 1;
+        justify-content: center;
+        align-items: center;
+
+
+    }
+    ul li{
+        list-style: none;
+    
+    }
+
+    ul li a {
+        text-decoration: none;
+        margin: 10px;
+        font-size: 40px;
+        text-align: center;
+        color: white;
+    }
+
+    .contenu {
+
+        margin: 10px;
+        display: flex;
+        justify-content: space-between;
+        
+        gap: 10px;
+
+    }
+
+    main{
+
+        width: 70%;
+      
+        flex: 3;
+       
+    }
+
+    aside{
+         width: 27%;
+        display: flex;
+       
+        flex-direction: column;
+
+        
+       
+    }
+
+    aside input[type="email"]{
+        width: 100%;
+        height: 50px;
+        border-radius: 8px;
+    }
+
+    
+    aside input[type="checkbox"]{
+        width: 100%;
+        height: 50px;
+        border-radius: 8px;
+    }
+
+    
+    aside input[type="submit"]{
+        margin-top: 20px;
+        width: 100%;
+        height: 50px;
+        border-radius: 8px;
+        background-color: rgb(10, 160, 160);
+        color: white;
+        
+    }
+
+
+
+    footer{
+        background-color: rgb(243, 155, 155);
+        font-size: 40px;
+        color: white;
+    }
+
+
+    article{
+        border: 2px solid black;
+        border-radius: 8px;
+        margin-bottom: 10px;
+
+    }
+
+    article h2{
+
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 40px;
+        text-transform: uppercase;
+        text-align: center;
+        font-weight: bold;
+    }
+
+
+    .date{
+        color: red;
+        letter-spacing: 4px;
+        margin: 4px;
+        padding: 10px;
+
+    }
+
+    .resume{
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 26px;
+        text-wrap: wrap;
+        text-align: center;
+
+    }
+
+    article a{
+        text-decoration: none;
+        color: red;
+        padding: 10px 10px 10px ;
+        background-color: black;
+        border-radius: 6px;
+        
+       
+    }
+
+
+</style>
+
+<body>
+    <header>
+        <p>mon petit blog</p>
+
+        <nav>
+            <ul>
+                <li><a href="#">acceuil</a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">Infos</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+<div class="contenu">
+    <main>
+    <article>
+        <h2>je suis le titre</h2>
+        <p class="date">publié le 27/07/2027</p>
+        <img src="vignette.jpg" alt="">
+        <p class="resume">Lorem ipsum dolor sit amet consectetur adipisicing elit. Unde eos perferendis sit odio in quidem provident placeat tempora aut, magnam repellendus esse ab minus, error quaerat. Alias iure necessitatibus vel.</p>
+        <a href="#">lire plus</a>
+
+    </article>
+    <article>
+        <h2>je suis le titre</h2>
+        <p class="date">publié le 27/07/2027</p>
+        <img src="vignette.jpg" alt="">
+        <p class="resume">Lorem ipsum dolor sit amet consectetur adipisicing elit. Unde eos perferendis sit odio in quidem provident placeat tempora aut, magnam repellendus esse ab minus, error quaerat. Alias iure necessitatibus vel.</p>
+        <a href="#">lire plus</a>
+
+    </article>
+    <article>
+        <h2>je suis le titre</h2>
+        <p class="date">publié le 27/07/2027</p>
+        <img src="vignette.jpg" alt="">
+        <p class="resume">Lorem ipsum dolor sit amet consectetur adipisicing elit. Unde eos perferendis sit odio in quidem provident placeat tempora aut, magnam repellendus esse ab minus, error quaerat. Alias iure necessitatibus vel.</p>
+        <a href="#">lire plus</a>
+
+    </article>
+</main>
+
+<aside>
+    <form action="">
+
+        <input type="email" name="" placeholder="votre email" id="">
+        <input type="checkbox" name="" value="se souvenir ?"  id="">
+        <input type="submit" value=" contacter nous">
+    </form>
+</aside>
+</div>
+
+
+</body>
+
+<footer>
+    <p>je suis le footer</p>
+</footer>
+</html>
